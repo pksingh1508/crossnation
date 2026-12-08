@@ -1002,26 +1002,7 @@
     "minutes": "{count, plural, one {# minuto} other {# minutos}}",
     "from": "Desde {price}",
     "bookNow": "Reservar",
-    "secure": "Pago seguro con Stripe",
-    "bankEyebrow": "Transferencia bancaria",
-    "bankTitle": "¿Prefieres pagar por transferencia?",
-    "bankText": "También puedes transferir la tarifa a la cuenta de nuestra empresa. Todos los pagos son en euros.",
-    "bankNote": "Asegúrate de que todos los datos son correctos antes de realizar la transferencia.",
-    "fields": {
-      "owner": "Titular de la cuenta",
-      "currency": "Moneda",
-      "iban": "IBAN",
-      "swift": "Código SWIFT/BIC",
-      "bankName": "Nombre del banco",
-      "bankAddress": "Dirección del banco",
-      "country": "País"
-    },
-    "copy": "Copiar {field}",
-    "copyShort": "Copiar",
-    "copied": "Copiado: {field}",
-    "copiedShort": "Copiado",
-    "copyAll": "Copiar todos los datos",
-    "copiedAll": "Todos los datos copiados"
+    "secure": "Pago seguro con Stripe"
   },
   "privacyPolicy": {
     "mainHeading": "EU Career Serwis – Términos, Condiciones y Políticas",

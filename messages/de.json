@@ -1002,26 +1002,7 @@
     "minutes": "{count, plural, one {# Minute} other {# Minuten}}",
     "from": "Ab {price}",
     "bookNow": "Jetzt buchen",
-    "secure": "Sichere Zahlung mit Stripe",
-    "bankEyebrow": "Banküberweisung",
-    "bankTitle": "Lieber per Überweisung bezahlen?",
-    "bankText": "Sie können die Gebühr auch auf unser Firmenkonto überweisen. Alle Zahlungen erfolgen in Euro.",
-    "bankNote": "Bitte prüfen Sie vor der Überweisung, ob alle Angaben korrekt sind.",
-    "fields": {
-      "owner": "Kontoinhaber",
-      "currency": "Währung",
-      "iban": "IBAN",
-      "swift": "SWIFT/BIC-Code",
-      "bankName": "Name der Bank",
-      "bankAddress": "Adresse der Bank",
-      "country": "Land"
-    },
-    "copy": "{field} kopieren",
-    "copyShort": "Kopieren",
-    "copied": "{field} kopiert",
-    "copiedShort": "Kopiert",
-    "copyAll": "Alle Angaben kopieren",
-    "copiedAll": "Alle Angaben kopiert"
+    "secure": "Sichere Zahlung mit Stripe"
   },
   "privacyPolicy": {
     "mainHeading": "EU Career Serwis – Allgemeine Geschäftsbedingungen und Richtlinien",

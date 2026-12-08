@@ -29,7 +29,6 @@ import { fontInter, fontPoppins } from "@/fonts";
 import { delay, RISE_ON_REVEAL } from "@/lib/animation";
 import { cn } from "@/lib/utils";
 import { getLocalizedPath } from "@/lib/locale-paths";
-import { BankDetails } from "./BankDetails";
 
 // Stripe's payment page for each price
 const STRIPE_LINKS = {
@@ -91,7 +90,7 @@ function useEuro() {
 
 /**
  * The booking page: who the advice is for, the three ways to meet with their prices and
- * a link to pay for each on Stripe, and the bank account for paying by transfer instead.
+ * a link to pay for each on Stripe.
  */
 export function BookAppointment() {
   const locale = useLocale();
@@ -112,7 +111,6 @@ export function BookAppointment() {
         </div>
         <Header />
         <Booking />
-        <BankDetails />
       </div>
     </MotionConfig>
   );
@@ -222,7 +220,7 @@ function Booking() {
   };
 
   return (
-    <div className="px-4 pt-14 pb-6 sm:pt-16">
+    <div className="px-4 pt-14 pb-20 sm:pt-16 sm:pb-24">
       <div
         ref={ref}
         data-reveal={reveal}
