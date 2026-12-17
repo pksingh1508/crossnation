@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 
-// An email address, a phone number (+48 22 208 5497) or a web address
+// An email address, a phone number (+48 787 277 550) or a web address
 const CONTACT =
   /([\w.+-]+@[\w-]+(?:\.[\w-]+)+)|(\+\d[\d ]{6,}\d)|((?:https?:\/\/)?www\.[\w-]+(?:\.[\w-]+)+)/g;
 

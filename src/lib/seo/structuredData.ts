@@ -24,7 +24,7 @@ export const organizationSchema = {
   foundingDate: "2020",
   contactPoint: {
     "@type": "ContactPoint",
-    telephone: "+48-22-268-3497",
+    telephone: siteConfig.contact.phone,
     contactType: "customer service",
     availableLanguage: [
       "English",
@@ -38,9 +38,9 @@ export const organizationSchema = {
   },
   address: {
     "@type": "PostalAddress",
-    streetAddress: "Ul Ludwika Idzikowskiego 16, 4th Floor",
-    addressLocality: "Warszawa",
-    postalCode: "00-710",
+    streetAddress: siteConfig.contact.address.street,
+    addressLocality: siteConfig.contact.address.city,
+    postalCode: siteConfig.contact.address.zipCode,
     addressRegion: "Mazowieckie",
     addressCountry: "PL",
   },
@@ -183,18 +183,18 @@ export const localBusinessSchema = {
   image: siteLogoUrl,
   "@id": siteConfig.url,
   url: siteConfig.url,
-  telephone: "+48-22-268-3497",
+  telephone: siteConfig.contact.phone,
   address: {
     "@type": "PostalAddress",
-    streetAddress: "Ul Ludwika Idzikowskiego 16, 4th Floor",
-    addressLocality: "Warszawa",
-    postalCode: "00-710",
+    streetAddress: siteConfig.contact.address.street,
+    addressLocality: siteConfig.contact.address.city,
+    postalCode: siteConfig.contact.address.zipCode,
     addressCountry: "PL",
   },
   geo: {
     "@type": "GeoCoordinates",
-    latitude: 52.2297,
-    longitude: 21.0122,
+    latitude: 52.2332,
+    longitude: 20.9923,
   },
   openingHoursSpecification: {
     "@type": "OpeningHoursSpecification",
